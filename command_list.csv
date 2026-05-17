@@ -1,0 +1,52 @@
+    1  git clone HW_10
+    2  git clone [200~HW_10
+    3  git clone https://github.com/aberendes/HW_10.git
+    4  cd HW_10
+    5  touch text_ignore.txt
+    6  git status
+    7  echo "text_ignore.txt" >> .gitignore
+    8  git status
+    9  git add .
+   10  git commit -m "Added gitignore for text_ignore.txt"
+   11  touch main_test.txt
+   12  git add .
+   13  git commit -m "Added main_test.txt"
+   14  git checkout -b develop
+   15  touch develop_test.txt
+   16  git add .
+   17  git commit -m "Added develop_test.txt"
+   18  echo "just a small change" >> develop_test.txt
+   19  git status
+   20  git add .
+   21  git commit -m "Updated develop_test.txt"
+   22  git checkout main
+   23  git merge develop
+   24  git log
+   25  history > command_list.csv
+   26  git add .
+   27  git commit -m "Added command history"
+   28  git push
+   29  rm ~/.bash_history
+   30  rm ~/.bash_history
+   31  git clone https://github.com/aberendes/HW_10.git
+   32  cd HW_10
+   33  touch text_ignore.txt
+   34  echo "text_ignore.txt" >> .gitignore
+   35  git status
+   36  git add .
+   37  git commit -m "Added gitignore for text_ignore.txt"
+   38  touch main_test.txt
+   39  git add .
+   40  git commit -m "Added main_tet.txt"
+   41  git checkout -b develop
+   42  touch develop_test.txt
+   43  git add .
+   44  git commit -m "Added develop_test.txt"
+   45  echo "just a small change" >> develop_test.txt
+   46  git status
+   47  git add .
+   48  git commit -m "Updated develop_test.txt"
+   49  git checkout main
+   50  git merge develop
+   51  git log
+   52  history > command_list.csv
